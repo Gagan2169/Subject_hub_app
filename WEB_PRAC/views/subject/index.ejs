@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="/styles.css">
+
+<div class="navbar">
+<h3>Subject App</h3>
+<div>
+<% if(currentUser){ %>
+Welcome <%= currentUser.username %> |
+<a href="/logout">Logout</a>
+<% } %>
+</div>
+</div>
+
+<div class="container">
+<h2>All Subjects</h2>
+
+<% subjects.forEach(s=>{ %>
+<div class="card">
+<h3><%= s.subjectName %></h3>
+<p>Price: ₹<%= s.price %></p>
+<p>Units: <%= s.units %></p>
+<a class="edit-btn" href="/subject/<%= s._id %>/edit">Edit</a>
+</div>
+<% }) %>
+</div>

@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="/styles.css">
+
+<h2 style="text-align:center;">Edit Subject</h2>
+
+<form method="POST" action="/subject/<%= subject._id %>">
+<input value="<%= subject.subjectName %>" readonly>
+<input name="price" value="<%= subject.price %>">
+<input name="image" value="<%= subject.image %>">
+<input name="units" value="<%= subject.units %>">
+<input name="teacherName" value="<%= subject.teacherName %>">
+<button>Update</button>
+</form>
